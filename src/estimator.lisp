@@ -4,7 +4,7 @@
 
 (defclass estimator ()
   ((invariants :initarg :invariants :reader estimator-invariants)
-   (buffer :initarg :buffer :initform (make-array +buffer-size+))
+   (buffer :initarg :buffer :initform (make-array +buffer-size+ :initial-element 0))
    (buffer-pos :initarg :buffer-pos :initform 0)
    (head :initarg :head :initform nil)
    (observations :initform 0 :accessor estimator-observations)
